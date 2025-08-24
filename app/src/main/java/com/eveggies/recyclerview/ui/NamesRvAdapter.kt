@@ -1,10 +1,11 @@
-package com.eveggies.recyclerview
+package com.eveggies.recyclerview.ui
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.eveggies.recyclerview.R
 
 class NamesRvAdapter(val names:List<String>) : RecyclerView.Adapter<NamesViewHolder>(){
     override fun onCreateViewHolder(

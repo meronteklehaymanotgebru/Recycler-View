@@ -1,4 +1,4 @@
-package com.eveggies.recyclerview
+package com.eveggies.recyclerview.ui
 
 import android.content.Context
 import android.content.Intent
@@ -8,8 +8,9 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.cardview.widget.CardView
 import androidx.recyclerview.widget.RecyclerView
-import com.eveggies.recyclerview.Post
+import com.eveggies.recyclerview.model.Post
 import com.eveggies.recyclerview.R
+import com.eveggies.recyclerview.ui.ViewPostActivity
 
 class PostRVAdapter(val context: Context,val posts: List<Post>): RecyclerView.Adapter<PostsViewHolder>() {
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): PostsViewHolder {

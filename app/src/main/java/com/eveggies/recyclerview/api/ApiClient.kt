@@ -1,8 +1,7 @@
-package com.eveggies.recyclerview
+package com.eveggies.recyclerview.api
 
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
-
 
 object ApiClient {
     var retrofit = Retrofit.Builder()

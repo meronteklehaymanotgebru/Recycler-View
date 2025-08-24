@@ -1,10 +1,12 @@
-package com.eveggies.recyclerview
+package com.eveggies.recyclerview.ui
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.eveggies.recyclerview.model.Comment
+import com.eveggies.recyclerview.R
 
 class CommentRvAdapter(private val comments: List<Comment>) :
     RecyclerView.Adapter<CommentRvAdapter.CommentViewHolder>() {
@@ -30,3 +32,4 @@ class CommentRvAdapter(private val comments: List<Comment>) :
         val tvCommentBody: TextView = itemView.findViewById(R.id.tvCommentBody)
     }
 }
+//mvvm model-view-view-model

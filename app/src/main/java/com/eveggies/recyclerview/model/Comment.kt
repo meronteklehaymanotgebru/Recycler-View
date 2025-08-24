@@ -1,4 +1,4 @@
-package com.eveggies.recyclerview
+package com.eveggies.recyclerview.model
 
 data class Comment(
     val postId: Int,
